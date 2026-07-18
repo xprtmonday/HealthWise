@@ -1,0 +1,354 @@
+body {
+    font-family: Arial, sans-serif;
+
+    background-image: linear-gradient(
+        rgba(240, 248, 245, 0.88),
+        rgba(240, 248, 245, 0.88)
+    ), url("health-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: #222;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #0b8f55;
+    text-align: center;
+}
+
+h2 {
+    color: #087f5b;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+} 
+.card {
+    background-color: gold;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+nav {
+    background-color: #0b8f55;
+    padding: 15px 5px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+html {
+    scroll-behavior: smooth;
+}
+.health-card {
+    background-color: #d8f3dc;
+}
+
+.nutrition-card {
+    background-color: #dbeafe;
+}
+
+.fitness-card {
+    background-color: #ffedd5;
+}
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    background-color: #0b8f55;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.learn-btn {
+    display: inline-block;
+    background-color: #0b8f55;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.learn-btn:hover {
+    background-color: #066b40;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #0b8f55;
+    color: white;
+    border-radius: 10px;
+}
+.health-tip {
+    background: #e8f5e9;
+    padding: 30px;
+    margin: 40px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.health-tip h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+.health-tip p {
+    color: #444;
+    font-size: 17px;
+    line-height: 1.6;
+}
+.bmi-section {
+    background: #ffffff;
+    padding: 30px;
+    margin: 40px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.bmi-section h2 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.bmi-section p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.bmi-section input {
+    display: block;
+    width: 80%;
+    max-width: 350px;
+    margin: 10px auto;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.bmi-section button {
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.bmi-section button:hover {
+    background: #1b5e20;
+}
+
+#bmi-result {
+    margin-top: 20px;
+}
+
+#bmi-result.normal {
+    color: green;
+}
+
+#bmi-result.warning {
+    color: orange;
+}
+
+#bmi-result.danger {
+    color: red;
+}
+.dark-mode {
+    background: #121212;
+    color: white;
+}
+
+.dark-mode .health-tip,
+.dark-mode .bmi-section {
+    background: #151515;
+}
+
+.dark-mode h2,
+.dark-mode h3 {
+    color: #90caf9;
+}
+
+.dark-mode p {
+    color: #ddd;
+}
+
+.dark-mode-btn {
+    background: #0b8f55;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 15px 0;
+    transition: 0.3s;
+}
+
+.dark-mode-btn:hover {
+    background: #066b40;
+    transform: scale(1.05);
+}
+
+.dark-mode .dark-mode-btn {
+    background: #333;
+    color: white;
+}
+.dark-mode .card p {
+  color: #333 !important;
+}
+.hero {
+    padding-top: 70px;
+}
+.about-section {
+    background: #ffffff;
+    padding: 30px;
+    margin: 40px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.dark-mode .about-section {
+    background: #151515;
+}
+
+.dark-mode .about-section p {
+    color: #ddd;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .card {
+        padding: 18px;
+        margin-top: 15px;
+    }
+
+    .card h2 {
+        font-size: 22px;
+    }
+
+    .health-tip,
+    .bmi-section,
+    .about-section {
+        margin: 25px 5px;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .dark-mode-btn {
+        width: 100%;
+    }
+}
+.site-header {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #0b8f55;
+}
+
+.site-header p {
+    margin-top: 5px;
+    color: #555;
+    font-size: 16px;
+}
+
+.dark-mode .site-header p {
+    color: #ddd;
+}
+
+@media (max-width: 600px) {
+    .logo {
+        font-size: 28px;
+    }
+
+    .site-header p {
+        font-size: 14px;
+    }
+}
+.dark-mode {
+    background-image: linear-gradient(
+        rgba(18, 18, 18, 0.92),
+        rgba(18, 18, 18, 0.92)
+    ), url("health-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}

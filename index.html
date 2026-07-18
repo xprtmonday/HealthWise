@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthWise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+  
+<body>
+  <header class="site-header">
+    <div class="logo">
+        🩺 <span>HealthWise</span>
+    </div>
+
+    <p>Your simple guide to a healthier life 🌿</p>
+  </header>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#health">Health Tips</a>
+    <a href="#nutrition">Nutrition</a>
+    <a href="#fitness">Fitness</a>
+  </nav>
+<button onclick="toggleDarkMode()" class="dark-mode-btn">🌙 Dark Mode</button>
+    <h1>Welcome to HealthWise 🩺</h1>
+
+    <p>Your simple guide to a healthier life.</p>
+<div class="card health-card" 
+id="health">
+    <h2>Health Tips</h2>
+    <p>Drink enough water, eat healthy food, and get enough sleep.</p>
+</div>
+
+<div class="card nutrition-card" id="nutrition">
+    <h2>Nutrition</h2>
+    <p>Eating fruits and vegetables can help support a healthy lifestyle.</p>
+</div>
+
+<div class="card fitness-card" 
+id="fitness">
+    <h2>Fitness</h2>
+    <p>Regular exercise can help keep your body strong and active.</p>
+</div>
+  <section class="about-section" id="about">
+    <h2>🌿 About HealthWise</h2>
+
+    <p>
+        HealthWise is a simple health platform created to help people
+        make better choices for their body and mind.
+    </p>
+
+    <p>
+        Our goal is to share easy health tips, nutrition advice,
+        fitness ideas, and useful health tools in a simple way.
+    </p>
+  </section>
+    <script>
+function calculateBMI() {
+    let weight = document.getElementById("weight").value;
+    let height = document.getElementById("height").value;
+
+    height = height / 100;
+
+    let bmi = weight / (height * height);
+
+    let result = "";
+    let resultClass = "";
+
+    if (bmi < 18.5) {
+        result = "Underweight";
+        resultClass = "warning";
+    } else if (bmi < 25) {
+        result = "Normal weight";
+        resultClass = "normal";
+    } else if (bmi < 30) {
+        result = "Overweight";
+        resultClass = "warning";
+    } else {
+        result = "Obese";
+        resultClass = "danger";
+    }
+
+    let bmiResult = document.getElementById("bmi-result");
+
+    bmiResult.innerHTML =
+        "Your BMI is: " + bmi.toFixed(1) + "<br>" + result;
+
+    bmiResult.className = resultClass;
+}
+      function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+    alert("Dark mode clicked!");
+      }
+      
+    </script>
+</body>
+</html>
